@@ -1,0 +1,101 @@
+{
+  "pipes": [
+    {
+      "pipe_id": "P-1",
+      "upstream_id": "CB-101",
+      "downstream_id": "MH-102",
+      "length_ft": "100",
+      "upstream_invert_ft": "738.10",
+      "downstream_invert_ft": "737.10"
+    },
+    {
+      "pipe_id": "P-2",
+      "upstream_id": "MH-102",
+      "downstream_id": "MH-103",
+      "length_ft": "120",
+      "upstream_invert_ft": "735.40",
+      "downstream_invert_ft": "733.96"
+    },
+    {
+      "pipe_id": "P-3",
+      "upstream_id": "MH-103",
+      "downstream_id": "OF-01",
+      "length_ft": "80",
+      "upstream_invert_ft": "735.40",
+      "downstream_invert_ft": "736.25"
+    },
+    {
+      "pipe_id": "P-4",
+      "upstream_id": "CB-104",
+      "downstream_id": "MH-103",
+      "length_ft": "100",
+      "upstream_invert_ft": "736.00",
+      "downstream_invert_ft": "735.40"
+    }
+  ],
+  "field_shots": [
+    {
+      "pipe_id": "P-1",
+      "structure_id": "CB-101",
+      "end": "upstream",
+      "shot_id": "S001",
+      "invert_ft": "738.10",
+      "quality": "measured",
+      "crew_note": "Tagged P-1 upstream at CB-101."
+    },
+    {
+      "pipe_id": "P-1",
+      "structure_id": "MH-102",
+      "end": "downstream",
+      "shot_id": "S002",
+      "invert_ft": "737.10",
+      "quality": "measured",
+      "crew_note": "Tagged P-1 downstream at MH-102."
+    },
+    {
+      "pipe_id": "P-2",
+      "structure_id": "MH-102",
+      "end": "upstream",
+      "shot_id": "S003",
+      "invert_ft": "736.90",
+      "quality": "measured",
+      "crew_note": "Tagged P-2 upstream at MH-102."
+    },
+    {
+      "pipe_id": "P-2",
+      "structure_id": "MH-103",
+      "end": "downstream",
+      "shot_id": "S004",
+      "invert_ft": "735.40",
+      "quality": "measured",
+      "crew_note": "Tagged P-2 downstream at MH-103."
+    },
+    {
+      "pipe_id": "P-3",
+      "structure_id": "MH-103",
+      "end": "upstream",
+      "shot_id": "S005",
+      "invert_ft": "735.40",
+      "quality": "measured",
+      "crew_note": "Tagged P-3 upstream at MH-103."
+    },
+    {
+      "pipe_id": "P-3",
+      "structure_id": "OF-01",
+      "end": "downstream",
+      "shot_id": "S006",
+      "invert_ft": "736.25",
+      "quality": "measured",
+      "crew_note": "Tagged P-3 downstream at OF-01."
+    },
+    {
+      "pipe_id": "P-4",
+      "structure_id": "CB-104",
+      "end": "upstream",
+      "shot_id": "S007",
+      "invert_ft": "736.00",
+      "quality": "measured",
+      "crew_note": "Tagged P-4 upstream at CB-104."
+    }
+  ]
+}
